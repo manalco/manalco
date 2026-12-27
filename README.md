@@ -37,7 +37,7 @@
 **Web · CMS · Frontend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,vue,nextjs,js,ts&theme=dark" alt="Web stack" />
+  <img src="https://skillicons.dev/icons?i=php,vue,react,nextjs,js,ts&theme=dark" alt="Web stack" />
   &nbsp;
   <img src="https://img.shields.io/badge/Drupal-0678BE?style=for-the-badge&logo=drupal&logoColor=white" alt="Drupal" height="48" />
 </p>
